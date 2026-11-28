@@ -404,7 +404,7 @@ input::placeholder{
     max-width: 1240px;
     height: 280px;
     background-image: url(img/Rectangle\ 18.png);
-    margin: 50px auto 0 auto;
+    margin: 30px auto 0 auto;
     
 }
 
@@ -436,6 +436,7 @@ display: flex;
     letter-spacing: 2%;
     line-height: 20px;
     font-weight: 500;
+    cursor: pointer;
 }
 
 
@@ -450,7 +451,7 @@ display: flex;
 .container-explore{
     max-width: 1240px;
     height: 48px;
-    margin:  55px auto;
+    margin:  52px auto;
     text-align: center;
 }
 
@@ -459,7 +460,7 @@ display: flex;
     font-weight: 600;
     letter-spacing: 0%;
     line-height: 140%;
-    margin: 0 0 16px 0;
+    margin: 0 0 8px 0;
 }
 
 .container-explore a{
@@ -478,13 +479,111 @@ display: flex;
     color: #4F4F4F;
 }
 
+
+
 .container-footer{
-    margin: 0 auto;
+    margin: 0 auto; 
     max-width: 1240px;
     height:auto;
     display: flex;
     justify-content: space-between;
+    padding: 52px 0;
+
 }
 
 
+.sub-footer{
+    margin: 0 0 50px 0;
+}
+
+
+
+.sub-footer a, .sub-footer img{
+    vertical-align: middle;
+    font-family: "Playfair Display", serif;
+}
+
+.sub-footer img {
+    width: 24px;
+    height: 24px;
+    
+}
+
+ul a{
+    text-decoration: none;
+    color: #4F4F4F;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+
+.sub-footer a{
+    font-size: 18px;
+    width: 131px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    text-decoration: none;
+    color: #1B1F2D;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.sub-footer p{
+    font-weight: 400;
+    font-size: 14px;
+    width: 197px;
+    height: 40px;
+    letter-spacing: 2%;
+    line-height: 140%;
+    margin: 10px 0 0 20px;
+}
+
+
+
+.footer-title{
+    font-family: "Playfair Display", serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #000000;
+}
+
+
+
+ul{
+    list-style: none;
+    margin: 15px 0 0px 0;
+    
+}
+
+ul li{
+    margin: 10px 0 0 0;
+}
+
+ul span{
+    color: #2F80ED;
+}
+
+/* GREY BAR */
+
+.footer-bar-grey{
+    width: 100%;
+    height: 45px;
+    background-color: #EBEBEB;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 3px;
+    padding-right: 150px;
+}
+
+.footer-bar-grey p{
+    font-family: "Playfair Display", serif;
+    color: #4F4F4F;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 0%;
+}
 
