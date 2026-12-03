@@ -330,7 +330,7 @@
 }
 
 .card-text2{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'SF Pro Display';
     width: 360px;
     margin: 20px 0 0 15px;
     font-size: 16px;
@@ -459,7 +459,7 @@
 }
 
 .banner-title{
-    font-family: "Playfair Display", serif;
+    font-family: 'SF Pro Display';
     width: 550px;
     font-size: 28px;
     font-weight: 400;
@@ -486,7 +486,7 @@
 /* EXPLORE */
 
 .explore{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'SF Pro Display';
     color: ##181818;
 }
 
@@ -515,7 +515,7 @@
 /* FOOTER */
 
 .footer-main{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'SF Pro Display';
     font-size: 14px;
     font-weight: 400;
     color: #4F4F4F;
@@ -542,7 +542,7 @@
 
 .sub-footer a, .sub-footer img{
     vertical-align: middle;
-    font-family: "Playfair Display", serif;
+    font-family: 'SF Pro Display';
 }
 
 .sub-footer img {
@@ -583,7 +583,7 @@ ul a{
 
 
 .footer-title{
-    font-family: "Playfair Display", serif;
+    font-family: 'SF Pro Display';
     font-weight: 500;
     font-size: 16px;
     line-height: 100%;
@@ -621,7 +621,7 @@ ul span{
 }
 
 .footer-bar-grey p{
-    font-family: "Playfair Display", serif;
+    font-family: 'SF Pro Display';
     color: #4F4F4F;
     font-weight: 400;
     font-size: 14px;
